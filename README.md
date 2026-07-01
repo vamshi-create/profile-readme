@@ -29,20 +29,20 @@
 ### 🤖 AI & Generative AI
 | Project | Description | Stack |
 |---|---|---|
-| [OCI GenAI Professional](./01-oci-genai-professional) | RAG pipelines, prompt engineering, LLM orchestration with LangChain | Python · LangChain · OCI · RAG |
-| [Azure AI Engineer](./02-azure-ai-engineer) | Computer vision, NLP, speech analytics using Azure Cognitive Services & Azure OpenAI | Python · Azure OpenAI · Cognitive Services |
+| [OCI GenAI Professional](https://github.com/vamshi-create/01-oci-genai-professional) | RAG pipelines, prompt engineering, LLM orchestration with LangChain | Python · LangChain · OCI · RAG |
+| [Azure AI Engineer](https://github.com/vamshi-create/02-azure-ai-engineer) | Computer vision, NLP, speech analytics using Azure Cognitive Services & Azure OpenAI | Python · Azure OpenAI · Cognitive Services |
 
 ### 📊 Data Science & Machine Learning
 | Project | Description | Stack |
 |---|---|---|
-| [Azure Data Scientist](./03-azure-data-scientist) | End-to-end ML pipelines with AutoML, MLflow tracking, and model deployment on Azure ML | Python · Azure ML · AutoML · MLflow |
-| [Power BI Analytics](./05-powerbi-analytics) | Business intelligence dashboards, DAX measures, and Python-powered data preparation | Power BI · DAX · Python · Pandas |
+| [Azure Data Scientist](https://github.com/vamshi-create/03-azure-data-scientist) | End-to-end ML pipelines with AutoML, MLflow tracking, and model deployment on Azure ML | Python · Azure ML · AutoML · MLflow |
+| [Power BI Analytics](https://github.com/vamshi-create/05-powerbi-analytics) | Business intelligence dashboards, DAX measures, and Python-powered data preparation | Power BI · DAX · Python · Pandas |
 
 ### 🛢️ Data Engineering & Cloud
 | Project | Description | Stack |
 |---|---|---|
-| [Azure Database Admin](./04-azure-db-admin) | Azure SQL performance tuning, HA/DR setup, security hardening, and automation scripts | T-SQL · Azure SQL · Python |
-| [Multi-Cloud Fundamentals](./06-multi-cloud-fundamentals) | AWS & Azure architecture walkthroughs, cost optimization, and multi-cloud comparison | AWS · Azure · CloudFormation · ARM |
+| [Azure Database Admin](https://github.com/vamshi-create/04-azure-db-admin) | Azure SQL performance tuning, HA/DR setup, security hardening, and automation scripts | T-SQL · Azure SQL · Python |
+| [Multi-Cloud Fundamentals](https://github.com/vamshi-create/06-multi-cloud-fundamentals) | AWS & Azure architecture walkthroughs, cost optimization, and multi-cloud comparison | AWS · Azure · CloudFormation · ARM |
 
 ---
 
@@ -58,8 +58,8 @@
 
 ## 📈 GitHub Stats
 
-![Vamshi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vamshi-bhongiri&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vamshi-bhongiri&layout=compact&theme=default&hide_border=true)
+![Vamshi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vamshi-create&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vamshi-create&layout=compact&theme=default&hide_border=true)
 
 ---
 
